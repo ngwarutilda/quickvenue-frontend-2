@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background-color: #F4F6FA;
+  color: #2D2D2D;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl font-medium transition-all duration-200 disabled:opacity-60 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-primary text-white hover:bg-primary/90 hover:shadow-lg; }
+  .btn-accent { @apply btn bg-accent text-white hover:bg-accent/90 hover:shadow-lg; }
+  .btn-danger { @apply btn bg-danger text-white hover:bg-danger/90; }
+  .btn-outline { @apply btn border border-gray-300 bg-white text-textdark hover:bg-gray-50; }
+  .card { @apply bg-white rounded-xl shadow-sm border border-gray-100 p-5; }
+  .input { @apply w-full px-3 py-2 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary bg-white; }
+  .label { @apply block text-sm font-medium text-textdark mb-1; }
+  .badge { @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold; }
+  .skeleton { @apply animate-pulse bg-gray-200 rounded-xl; }
+}
